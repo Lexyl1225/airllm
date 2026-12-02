@@ -8,7 +8,7 @@ class TestMlxInputTypes(unittest.TestCase):
         import mlx.core as mx
         import torch
 
-        from ..airllm.airllm_llama_mlx import _coerce_to_mlx_array
+        from airllm.airllm_llama_mlx import _coerce_to_mlx_array
 
         input_ids = torch.tensor([[1, 2, 3]], dtype=torch.long)
         converted = _coerce_to_mlx_array(input_ids)
@@ -20,7 +20,7 @@ class TestMlxInputTypes(unittest.TestCase):
     def test_existing_mlx_array_is_reused(self):
         import mlx.core as mx
 
-        from ..airllm.airllm_llama_mlx import _coerce_to_mlx_array
+        from airllm.airllm_llama_mlx import _coerce_to_mlx_array
 
         input_ids = mx.array([[1, 2, 3]])
 

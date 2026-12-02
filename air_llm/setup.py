@@ -25,6 +25,7 @@ setuptools.setup(
     long_description_content_type="text/markdown",
     url="https://github.com/lyogavin/airllm",
     packages=setuptools.find_packages(),
+    python_requires=">=3.10",
     # Keep the dependency surface small and pinned to a tested range so a plain
     # `pip install airllm` gives users a known-good stack with no manual upgrades.
     install_requires=[
@@ -42,7 +43,6 @@ setuptools.setup(
     ],
     classifiers=[
         "Programming Language :: Python :: 3",
-        "License :: OSI Approved :: Apache Software License",
         "Operating System :: OS Independent",
     ],
 )

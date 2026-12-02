@@ -1,5 +1,7 @@
 from sys import platform
 
+from ._version import __version__
+
 is_on_mac_os = False
 
 if platform == "darwin":

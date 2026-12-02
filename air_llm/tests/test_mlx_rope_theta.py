@@ -50,7 +50,7 @@ def _ensure_mlx_mocked():
 
 _ensure_mlx_mocked()
 
-from ..airllm.airllm_llama_mlx import get_model_args_from_config
+from airllm.airllm_llama_mlx import get_model_args_from_config
 
 
 def _base_config(**overrides):
